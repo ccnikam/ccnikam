@@ -24,7 +24,7 @@ Nashik, India · B.Tech Computer Engineering, SNJB College of Engineering
 
 TypeScript · JavaScript · HTML · CSS · Node.js · Git
 
-Currently learning: C · Python · Data Structures
+Currently learning: C · Python · Data structures & algorithms
 
 ## Contact
 
