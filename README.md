@@ -12,7 +12,7 @@ Building real tools for everyday shops — billing, point-of-sale and offline-fi
 
 ---
 
-## ⛏️ Featured Projects — Crafted Builds
+## Featured Projects
 
 <table>
 <tr>
@@ -22,8 +22,8 @@ Building real tools for everyday shops — billing, point-of-sale and offline-fi
 
 ### 🔴 [Quick Sync Link](https://github.com/ccnikam/quick-sync-link)
 
-**Redstone-Powered Offline-First Point-of-Sale.**
-A retail POS that keeps selling without a connection and syncs everything the moment it returns. Built for real shops, real counters, real network drops.
+**Offline-First Point-of-Sale for Retail Stores.**
+Used at shop counters to create bills and record sales. It keeps working without an internet connection and syncs all data automatically when the connection returns, so billing never stops during network drops.
 
 `TypeScript` `Vite` `Supabase` · 🌐 [Live app](https://quick-sync-link.lovable.app)
 
@@ -34,8 +34,8 @@ A retail POS that keeps selling without a connection and syncs everything the mo
 
 ### 💎 [Smart Billing System](https://github.com/ccnikam/Smart-billing-system)
 
-**Villager-Trading Billing & Invoicing, Straight From the Browser.**
-Fast, clean billing and invoice generation for everyday shops — no framework, no build step, just open and bill.
+**Browser-Based Billing & Invoicing for Small Businesses.**
+Used to generate customer bills and invoices quickly from any browser — no installation, no framework and no build step required.
 
 `JavaScript` `HTML` `CSS`
 
@@ -45,7 +45,7 @@ Fast, clean billing and invoice generation for everyday shops — no framework, 
 
 ---
 
-## 🧰 Inventory — Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -74,6 +74,6 @@ Fast, clean billing and invoice generation for everyday shops — no framework, 
 
 <div align="center">
 
-*⛏️ Crafting software that works for real people, in real shops.*
+*Building practical software for real businesses.*
 
 </div>
