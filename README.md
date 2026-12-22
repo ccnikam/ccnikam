@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v2.svg" alt="Shree — building billing, POS and offline-first web apps" width="100%"/>
+<img src="assets/banner-v3.svg" alt="Shree — building billing, POS and offline-first web apps" width="100%"/>
 
 **Software Developer · JavaScript & TypeScript**
 
