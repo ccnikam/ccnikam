@@ -45,6 +45,22 @@ Used to generate customer bills and invoices quickly from any browser — no ins
 
 ---
 
+---
+
+## Creative Coding — Animations
+
+Interactive canvas animations built with HTML, CSS and JavaScript. Each project is a separate repository — open `index.html` to run it.
+
+- **[Jarvis Universe](https://github.com/ccnikam/jarvis-universe)** — Animated universe interface with a glowing core, neural clusters and orbit rings
+- **[Fireworks Festival](https://github.com/ccnikam/fireworks-festival)** — Pixel-style fireworks over a cable-stayed bridge at night
+- **[Icarus Halftone](https://github.com/ccnikam/icarus-halftone)** — Colour halftone animation of Icarus flying into the sun and falling to the sea
+- **[Cosmic Tree](https://github.com/ccnikam/cosmic-tree)** — Glowing cosmic tree with branching limbs, flowers and curly roots
+- **[Lakeside Seasons](https://github.com/ccnikam/lakeside-seasons)** — Pixel dot-matrix lakeside scene cycling through summer, autumn and winter
+- **[Heart ASCII Art](https://github.com/ccnikam/heart-ascii-art)** — ASCII-art heart ringed by "I love you" in many languages
+- **[I Love You Heart](https://github.com/ccnikam/i-love-you-heart)** — Heart built layer by layer from tiny "I love you" texts
+- **[Pink Heart](https://github.com/ccnikam/pink-heart)** — Pink heart drawn by 320 radial spokes on black
+- **[Flower Garden](https://github.com/ccnikam/flower-garden)** — Animated flower garden with blooming flowers and falling petals
+
 ## Tech Stack
 
 <div align="center">
