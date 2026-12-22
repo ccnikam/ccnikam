@@ -69,6 +69,7 @@ Used to generate customer bills and invoices quickly from any browser — no ins
 ## 📫 Connect
 
 - 🌐 Live project: [quick-sync-link.lovable.app](https://quick-sync-link.lovable.app)
+- 📧 Email: [mr.chaitanya360@gmail.com](mailto:mr.chaitanya360@gmail.com)
 - 💬 Open an issue on any repository to reach me
 - 📍 Nashik, India
 
