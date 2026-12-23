@@ -87,14 +87,11 @@ Interactive canvas animations built with HTML, CSS and JavaScript. Each project 
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/2ea043/ccnikam" alt="Shree's GitHub contribution graph" width="100%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ccnikam&theme=tokyonight&no-frame=true&no-bg=true&column=6" alt="Shree's GitHub trophies" width="100%"/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=ccnikam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Shree's GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ccnikam&layout=compact&theme=tokyonight&hide_border=true" alt="Shree's most used languages" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=ccnikam&theme=tokyonight&hide_border=true" alt="Shree's contribution streak" width="70%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ccnikam/ccnikam/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ccnikam/ccnikam/output/snake.svg"/>
+  <img alt="Shree's contribution snake animation" src="https://raw.githubusercontent.com/ccnikam/ccnikam/output/snake.svg" width="100%"/>
+</picture>
 
 </div>
 
