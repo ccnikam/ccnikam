@@ -99,21 +99,31 @@ def main(out="assets/snake-dodge.svg"):
             seg.append(node)
             node = came.get(node)
         return list(reversed(seg))
-    # waypoints: sweep columns top/bottom so snake moves up/down too
-    cells = [(0, 3)]
-    cur = (0, 3)
-    step = 5
-    for i, x in enumerate(range(step, cols, step)):
-        for goal in [(x, 0 if i % 2 == 0 else rows - 1),
-                     (x, rows - 1 if i % 2 == 0 else 0)]:
-            if goal in blocked:
-                goal = (goal[0], 3)
-            seg = astar(cur, goal)
-            cells += seg
-            if seg:
-                cur = seg[-1]
-    seg = astar(cur, (cols - 1, 3))
-    cells += seg
+    # random walk: only up/down/left/right, dodging contributions
+    import random
+    rng = random.Random(42)
+    cells = [(2, 3)]
+    cur, prev = (2, 3), None
+    for _ in range(420):
+        options = []
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            nxt = (cur[0] + dx, cur[1] + dy)
+            if not (0 <= nxt[0] < cols and 0 <= nxt[1] < rows):
+                continue
+            if nxt in blocked or nxt == prev:
+                continue
+            weight = 3 if dx == 1 else 1  # drift rightwards overall
+            if nxt in cells[-14:]:
+                weight = 0.2
+            options.append((nxt, weight))
+        if not options:
+            options = [((cur[0] - 1, cur[1]), 1)]
+        nxt = rng.choices([o for o, w in options],
+                          weights=[w for o, w in options])[0]
+        prev, cur = cur, nxt
+        cells.append(cur)
+        if cur[0] >= cols - 2:
+            break
     path = cells
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
              f'viewBox="0 0 {w} {h}">']
