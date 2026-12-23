@@ -87,7 +87,7 @@ Interactive canvas animations built with HTML, CSS and JavaScript. Each project 
 
 <div align="center">
 
-<img alt="Shree's contribution snake animation" src="assets/snake-dodge.svg" width="100%"/>
+<img alt="Shree's contribution snake animation" src="assets/snake-dodge-v2.svg" width="100%"/>
 
 </div>
 
