@@ -87,11 +87,7 @@ Interactive canvas animations built with HTML, CSS and JavaScript. Each project 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ccnikam/ccnikam/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ccnikam/ccnikam/output/snake.svg"/>
-  <img alt="Shree's contribution snake animation" src="https://raw.githubusercontent.com/ccnikam/ccnikam/output/snake.svg" width="100%"/>
-</picture>
+<img alt="Shree's contribution snake animation" src="assets/snake-dodge.svg" width="100%"/>
 
 </div>
 
