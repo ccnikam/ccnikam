@@ -83,6 +83,16 @@ Interactive canvas animations built with HTML, CSS and JavaScript. Each project 
 
 ---
 
+## Contribution Graph
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/2ea043/ccnikam" alt="Shree's GitHub contribution graph" width="100%"/>
+
+</div>
+
+---
+
 ## 📫 Connect
 
 - 🌐 Live project: [quick-sync-link.lovable.app](https://quick-sync-link.lovable.app)
