@@ -73,11 +73,47 @@ def main(out="assets/snake-dodge.svg"):
     h = PAD * 2 + rows * (CELL + GAP) - GAP
     def cx(x): return PAD + x * (CELL + GAP) + CELL / 2
     def cy(y): return PAD + y * (CELL + GAP) + CELL / 2
-    # only left/right/up/down: cell-by-cell serpentine, discrete steps
-    cells = []
-    for r in range(rows):
-        xs = range(cols) if r % 2 == 0 else range(cols - 1, -1, -1)
-        cells += [(x, r) for x in xs]
+    # only left/right/up/down, dodging contribution squares (never eats)
+    blocked = {p for p, lv in grid.items() if lv > 0}
+    def astar(start, goal):
+        open_h = [(0, start)]
+        came, g = {start: None}, {start: 0}
+        while open_h:
+            _, node = heapq.heappop(open_h)
+            if node == goal:
+                break
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                nxt = (node[0] + dx, node[1] + dy)
+                if not (0 <= nxt[0] < cols and 0 <= nxt[1] < rows):
+                    continue
+                if nxt in blocked and nxt != goal:
+                    continue
+                ng = g[node] + 1
+                if nxt not in g or ng < g[nxt]:
+                    g[nxt] = ng
+                    came[nxt] = node
+                    h = abs(goal[0] - nxt[0]) + abs(goal[1] - nxt[1])
+                    heapq.heappush(open_h, (ng + h, nxt))
+        seg, node = [], goal
+        while node is not None and node != start:
+            seg.append(node)
+            node = came.get(node)
+        return list(reversed(seg))
+    # waypoints: sweep columns top/bottom so snake moves up/down too
+    cells = [(0, 3)]
+    cur = (0, 3)
+    step = 5
+    for i, x in enumerate(range(step, cols, step)):
+        for goal in [(x, 0 if i % 2 == 0 else rows - 1),
+                     (x, rows - 1 if i % 2 == 0 else 0)]:
+            if goal in blocked:
+                goal = (goal[0], 3)
+            seg = astar(cur, goal)
+            cells += seg
+            if seg:
+                cur = seg[-1]
+    seg = astar(cur, (cols - 1, 3))
+    cells += seg
     path = cells
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
              f'viewBox="0 0 {w} {h}">']
