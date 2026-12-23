@@ -73,7 +73,14 @@ def main(out="assets/snake-dodge.svg"):
     h = PAD * 2 + rows * (CELL + GAP) - GAP
     def cx(x): return PAD + x * (CELL + GAP) + CELL / 2
     def cy(y): return PAD + y * (CELL + GAP) + CELL / 2
-    path = find_path(grid, cols)
+    # straight lines: serpentine row by row, no weaving
+    path = [(-2, 0)]
+    for r in range(rows):
+        if r % 2 == 0:
+            path += [(0, r), (cols - 1, r)]
+        else:
+            path += [(cols - 1, r), (0, r)]
+    path.append((cols + 1, rows - 1))
     d = "M " + " L ".join(f"{cx(x):.0f} {cy(y):.0f}" for x, y in path)
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
              f'viewBox="0 0 {w} {h}">']
