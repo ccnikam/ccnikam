@@ -89,6 +89,13 @@ Interactive canvas animations built with HTML, CSS and JavaScript. Each project 
 
 <img src="https://ghchart.rshah.org/2ea043/ccnikam" alt="Shree's GitHub contribution graph" width="100%"/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ccnikam&theme=react-dark&hide_border=true&area=true&custom_title=Commit%20Activity" alt="Shree's commit activity graph" width="100%"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ccnikam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Shree's GitHub stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ccnikam&layout=compact&theme=tokyonight&hide_border=true" alt="Shree's most used languages" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=ccnikam&theme=tokyonight&hide_border=true" alt="Shree's contribution streak" width="70%"/>
+
 </div>
 
 ---
