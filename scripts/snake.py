@@ -73,15 +73,12 @@ def main(out="assets/snake-dodge.svg"):
     h = PAD * 2 + rows * (CELL + GAP) - GAP
     def cx(x): return PAD + x * (CELL + GAP) + CELL / 2
     def cy(y): return PAD + y * (CELL + GAP) + CELL / 2
-    # straight lines: serpentine row by row, no weaving
-    path = [(-2, 0)]
+    # only left/right/up/down: cell-by-cell serpentine, discrete steps
+    cells = []
     for r in range(rows):
-        if r % 2 == 0:
-            path += [(0, r), (cols - 1, r)]
-        else:
-            path += [(cols - 1, r), (0, r)]
-    path.append((cols + 1, rows - 1))
-    d = "M " + " L ".join(f"{cx(x):.0f} {cy(y):.0f}" for x, y in path)
+        xs = range(cols) if r % 2 == 0 else range(cols - 1, -1, -1)
+        cells += [(x, r) for x in xs]
+    path = cells
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
              f'viewBox="0 0 {w} {h}">']
     for (x, y), level in sorted(grid.items()):
@@ -90,19 +87,29 @@ def main(out="assets/snake-dodge.svg"):
             f'width="{CELL}" height="{CELL}" rx="3" fill="{COLORS[level]}"/>')
     # snake: squares of different sizes, head biggest
     sizes = [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4]
-    dur = 20
+    step = 0.09  # seconds per cell
+    dur = step * len(cells)
+    def values(offset, dx=0, dy=0):
+        pts = []
+        for k in range(len(cells)):
+            x, y = cells[(k - offset) % len(cells)]
+            pts.append(f"{cx(x) + dx:.0f} {cy(y) + dy:.0f}")
+        return ";".join(pts)
     for i, s in enumerate(sizes):
         color = SNAKE[i % len(SNAKE)]
         parts.append(
             f'<rect x="{-s/2}" y="{-s/2}" width="{s}" height="{s}" rx="{s/4}" '
             f'fill="{color}" opacity="{1 - i * 0.045:.2f}">'
-            f'<animateMotion dur="{dur}s" repeatCount="indefinite" '
-            f'begin="{-i * 0.22:.2f}s" path="{d}"/></rect>')
+            f'<animateTransform attributeName="transform" type="translate" '
+            f'calcMode="discrete" dur="{dur:.1f}s" repeatCount="indefinite" '
+            f'values="{values(i)}"/></rect>')
     # eyes on head
     for dy in (-3.5, 3.5):
         parts.append(
             f'<circle cx="3" cy="{dy}" r="1.8" fill="#0d1117">'
-            f'<animateMotion dur="{dur}s" repeatCount="indefinite" path="{d}"/></circle>')
+            f'<animateTransform attributeName="transform" type="translate" '
+            f'calcMode="discrete" dur="{dur:.1f}s" repeatCount="indefinite" '
+            f'values="{values(0)}"/></circle>')
     parts.append("</svg>")
     with open(out, "w") as f:
         f.write("\n".join(parts))
