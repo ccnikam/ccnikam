@@ -18,7 +18,7 @@ Building real tools for everyday shops — billing, point-of-sale and offline-fi
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ccnikam/kusum-palace-pos"><img src="assets/banner-v8.svg" alt="Kusum Palace POS preview" width="100%"/></a>
+<a href="https://github.com/ccnikam/kusum-palace-pos"><img src="https://raw.githubusercontent.com/ccnikam/kusum-palace-pos/main/assets/banner.svg" alt="Kusum Palace POS preview" width="100%"/></a>
 
 ### 🔴 [Kusum Palace POS](https://github.com/ccnikam/kusum-palace-pos)
 
