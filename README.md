@@ -18,14 +18,14 @@ Building real tools for everyday shops — billing, point-of-sale and offline-fi
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ccnikam/quick-sync-link"><img src="assets/quick-sync-link.svg" alt="Quick Sync Link preview" width="100%"/></a>
+<a href="https://github.com/ccnikam/kusum-palace-pos"><img src="assets/banner-v8.svg" alt="Kusum Palace POS preview" width="100%"/></a>
 
-### 🔴 [Quick Sync Link](https://github.com/ccnikam/quick-sync-link)
+### 🔴 [Kusum Palace POS](https://github.com/ccnikam/kusum-palace-pos)
 
-**Offline-First Point-of-Sale for Retail Stores.**
-Used at shop counters to create bills and record sales. It keeps working without an internet connection and syncs all data automatically when the connection returns, so billing never stops during network drops.
+**Hotel Kusum Palace POS — Restaurant Billing & Kitchen Management.**
+A complete POS for Hotel Kusum Palace covering table billing, KOT delta printing and kitchen display, veg/non-veg menu, GST invoicing, khata (customer credit), stock management, staff salary automation, role-based PIN access, thermal printing, CSV/A4 reports and automatic sync.
 
-`TypeScript` `Vite` `Supabase`
+`HTML` `CSS` `JavaScript` `Thermal Printing` `GST`
 
 </td>
 <td width="50%" valign="top">
