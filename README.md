@@ -25,7 +25,7 @@ Building real tools for everyday shops — billing, point-of-sale and offline-fi
 **Offline-First Point-of-Sale for Retail Stores.**
 Used at shop counters to create bills and record sales. It keeps working without an internet connection and syncs all data automatically when the connection returns, so billing never stops during network drops.
 
-`TypeScript` `Vite` `Supabase` · 🌐 [Live app](https://quick-sync-link.lovable.app)
+`TypeScript` `Vite` `Supabase`
 
 </td>
 <td width="50%" valign="top">
@@ -95,7 +95,7 @@ Interactive canvas animations built with HTML, CSS and JavaScript. Each project 
 
 ## 📫 Connect
 
-- 🌐 Live project: [quick-sync-link.lovable.app](https://quick-sync-link.lovable.app)
+
 - 📧 Email: [mr.chaitanya360@gmail.com](mailto:mr.chaitanya360@gmail.com)
 - 💬 Open an issue on any repository to reach me
 - 📍 Nashik, India
